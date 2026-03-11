@@ -1,0 +1,342 @@
+:root {
+    --bg: #0b1020;
+    --card: #111a33;
+    --text: #e7ecff;
+    --muted: rgba(231, 236, 255, 0.7);
+    --accent: #6ea8fe;
+    --danger: #ff5c7a;
+    --border: rgba(231, 236, 255, 0.14);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: radial-gradient(800px 500px at 20% 10%, rgba(110, 168, 254, 0.22), transparent 60%),
+        radial-gradient(700px 500px at 80% 0%, rgba(255, 92, 122, 0.16), transparent 60%),
+        var(--bg);
+    color: var(--text);
+}
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 28px 16px 56px;
+}
+
+.header {
+    margin-bottom: 16px;
+}
+
+.h1 {
+    margin: 0 0 6px;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.subtitle {
+    margin: 0;
+    color: var(--muted);
+}
+
+.form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: rgba(17, 26, 51, 0.7);
+    backdrop-filter: blur(6px);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.input {
+    height: 38px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(0, 0, 0, 0.22);
+    color: var(--text);
+    padding: 0 12px;
+    outline: none;
+}
+
+.input:focus {
+    border-color: rgba(110, 168, 254, 0.65);
+}
+
+.button {
+    height: 38px;
+    border-radius: 10px;
+    border: 1px solid rgba(110, 168, 254, 0.5);
+    background: rgba(110, 168, 254, 0.18);
+    color: var(--text);
+    padding: 0 14px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.button:hover {
+    background: rgba(110, 168, 254, 0.28);
+}
+
+.button.danger {
+    border-color: rgba(255, 92, 122, 0.35);
+    background: rgba(255, 92, 122, 0.14);
+}
+
+.button.danger:hover {
+    background: rgba(255, 92, 122, 0.22);
+}
+
+.error {
+    grid-column: 1 / -1;
+    color: #ffd1da;
+    background: rgba(255, 92, 122, 0.12);
+    border: 1px solid rgba(255, 92, 122, 0.3);
+    padding: 10px 12px;
+    border-radius: 10px;
+}
+
+.toolbar {
+    margin-top: 12px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: rgba(17, 26, 51, 0.55);
+    backdrop-filter: blur(6px);
+}
+
+.toolbarGroup {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.toolbarLabel {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.select {
+    height: 34px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(0, 0, 0, 0.22);
+    color: var(--text);
+    padding: 0 10px;
+    outline: none;
+}
+
+.grid {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.empty {
+    margin-top: 16px;
+    color: var(--muted);
+    padding: 14px;
+    border: 1px dashed var(--border);
+    border-radius: 14px;
+}
+
+.clockCard {
+    position: relative;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 14px;
+    background: rgba(17, 26, 51, 0.7);
+    backdrop-filter: blur(6px);
+    min-height: 290px;
+}
+
+.removeBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 92, 122, 0.35);
+    background: rgba(255, 92, 122, 0.14);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.removeBtn:hover {
+    background: rgba(255, 92, 122, 0.22);
+}
+
+.clockTitle {
+    margin-bottom: 10px;
+    padding-right: 34px;
+}
+
+.cityName {
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.cityOffset {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+.clockFace {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    margin: 12px auto 10px;
+    border: 2px solid rgba(231, 236, 255, 0.25);
+    background:
+        radial-gradient(circle at center, rgba(255, 255, 255, 0.08) 0 2px, transparent 3px),
+        radial-gradient(circle at center, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.36));
+    position: relative;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+.ticks {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+}
+
+.tick {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: 0% 50%;
+    border-radius: 2px;
+    opacity: 0.9;
+}
+
+.tick.minor {
+    width: 76px;
+    height: 1px;
+    background: rgba(231, 236, 255, 0.18);
+}
+
+.tick.major {
+    width: 76px;
+    height: 2px;
+    background: rgba(231, 236, 255, 0.38);
+}
+
+.tick::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 8px;
+    height: 100%;
+    background: currentColor;
+}
+
+.tick.minor::after {
+    background: rgba(231, 236, 255, 0.18);
+}
+
+.tick.major::after {
+    background: rgba(231, 236, 255, 0.38);
+}
+
+/* Numbers */
+.num {
+    position: absolute;
+    font-size: 12px;
+    color: rgba(231, 236, 255, 0.7);
+    font-weight: 700;
+    transform: translate(-50%, -50%);
+    user-select: none;
+}
+
+.num.n12 {
+    left: 50%;
+    top: 16%;
+}
+
+.num.n3 {
+    left: 84%;
+    top: 50%;
+}
+
+.num.n6 {
+    left: 50%;
+    top: 84%;
+}
+
+.num.n9 {
+    left: 16%;
+    top: 50%;
+}
+
+/* Hands */
+.hand {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: 0% 50%;
+    border-radius: 8px;
+}
+
+.hand.hour {
+    width: 50px;
+    height: 4px;
+    background: rgba(231, 236, 255, 0.85);
+}
+
+.hand.minute {
+    width: 66px;
+    height: 3px;
+    background: rgba(231, 236, 255, 0.75);
+}
+
+.hand.second {
+    width: 76px;
+    height: 2px;
+    background: var(--accent);
+}
+
+.pin {
+    width: 9px;
+    height: 9px;
+    background: rgba(231, 236, 255, 0.9);
+    border: 2px solid rgba(0, 0, 0, 0.25);
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.digital {
+    text-align: center;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    color: rgba(231, 236, 255, 0.88);
+    font-size: 14px;
+}
