@@ -16,6 +16,4 @@
 
 ## Online demo
 
-![alt text](public/demo.jpg)
-
-<https://sadliyvi.github.io/HW_React_Life_Cicle_Watch/>
+[![Online demo](public/demo.jpg)](https://sadliyvi.github.io/HW_React_Life_Cicle_Watch/)
