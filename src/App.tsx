@@ -127,7 +127,7 @@ export class App extends React.Component<Record<string, never>, State> {
         <header className="header">
           <h1 className="h1">World Watches</h1>
           <p className="subtitle">
-            Class Components + Lifecycle cleanup. Сохранение в localStorage, сортировка, уникальные города.
+            Создай свою коллекцию часов
           </p>
         </header>
 
